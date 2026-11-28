@@ -56,7 +56,7 @@ export const menuSections: Record<MenuSection, MenuSectionConfig> = {
 
 export const menuItems: MenuItem[] = [
   // Appetizer
-  { id: "prawn-crackers", name: "Prawn Crackers With Sweet Chilli Sauce", description: "Crunchy prawn crackers served with sweet chilli sauce.", price: 4000, section: "food", category: "appetizer", image: "/images/menu/prawn-cracker.jpg", orderable: true },
+  { id: "prawn-crackers", name: "Prawn Crackers With Sweet Chilli Sauce", description: "Crunchy prawn crackers served with sweet chilli sauce.", price: 4000, section: "food", category: "appetizer", image: "/images/menu/prawn-cracker-sauce.jpeg", orderable: true },
   { id: "club-sandwich", name: "Club sandwich & fries", description: "A toasted club sandwich served with a side of fries.", price: 10000, section: "food", category: "appetizer", image: "/images/menu/club-sandwich.jpg", orderable: true },
   { id: "pancakes", name: "Fluffy pancakes with sausages or fried chicken", description: "Fluffy pancakes served with your choice of sausages or fried chicken.", price: 15000, section: "food", category: "appetizer", image: "/images/menu/pancakes.jpg", orderable: true },
   { id: "tacos", name: "Beef/Chicken Tacos", description: "Beef or chicken tucked into soft tortillas for a satisfying savoury bite.", price: 15000, section: "food", category: "appetizer", image: "/images/menu/beef-tacos.jpg", orderable: true },

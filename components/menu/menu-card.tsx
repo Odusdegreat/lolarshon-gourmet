@@ -121,6 +121,7 @@ export function MenuCard({ item }: { item: MenuItem }) {
       <DialogContent className="max-w-5xl">
         <DialogTitle>{item.name}</DialogTitle>
         <DialogDescription>{item.ingredients ? `${item.ingredients}. ${item.description}` : item.description}</DialogDescription>
+        <p className="font-medium text-brand tabular-nums">{formatPrice(item.price)}</p>
         {item.image && (
           <div className="relative mx-auto h-[min(70dvh,55rem)] w-full">
             <Image src={item.image} alt={item.name} fill sizes="(min-width: 1024px) 80vw, 96vw" className="object-contain" />
