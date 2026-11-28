@@ -22,7 +22,7 @@ const navigation = [
 ];
 
 function AuthenticationSetupMessage() {
-  return (
+  return (       
     <div className="mx-auto my-16 max-w-2xl rounded-xl border bg-card p-8 shadow-sm">
       <h1 className="text-2xl font-semibold">AI Blog Manager setup required</h1>
       <p className="mt-3 text-sm leading-6 text-muted-foreground">

@@ -12,7 +12,7 @@ const featuredImages = [
   {
     src: "/images/menu/singapore-noodles.jpg",
     alt: "Singapore noodles from Lolar Shon's Gourmet",
-    href: "/menu/food?category=pastas-noodles-dishes#menu-Singapore%20Noodles",
+    href: "/menu/food?category=pastas-noodles-dishes&item=singapore-noodles",
     caption: "Singapore Noodles",
   },
   {
@@ -24,13 +24,13 @@ const featuredImages = [
   {
     src: "/images/menu/isiewu.webp",
     alt: "Isiewu (Goat Head) from Lolar Shon's Gourmet",
-    href: "/menu/food?category=africana#menu-isiewu",
+    href: "/menu/food?category=africana&item=isiewu",
     caption: "Isiewu (Goat Head)",
   },
   {
     src: "/images/menu/freshly-palm-wine.jpeg",
     alt: "Fresh palm wine available at Lolar Shon's Gourmet",
-    href: "/menu/mixology?category=mixology-spirits#menu-palm-wine",
+    href: "/menu/mixology?category=mixology-spirits&item=palm-wine",
     caption: "FRESH...No sweeteners or Preservatives!",
   },
 ];
@@ -69,7 +69,7 @@ export function FeaturedMenu() {
   }, []);
 
   return (
-    <Section className="bg-secondary/40">
+    <Section id="featured-menu" className="bg-secondary/40 scroll-mt-24">
       <Container>
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <SectionHeading title="Featured from the Menu" description="A taste of what we prepare." />

@@ -10,14 +10,14 @@ import * as anime from "animejs";
 
 const heroPhotos = [
   {
-    src: "/images/menu/table-sets.jpeg",
+    src: "/images/menu/table-set.jpeg",
     alt: "Dining tables set for guests at Lolar Shon's Gourmet",
     title: "Table settings",
     width: 817,
     height: 1047,
   },
   {
-    src: "/images/menu/gourmet-design.jpg",
+    src: "/images/menu/gourmet-dining-new.jpeg",
     alt: "The dining space at Lolar Shon's Gourmet",
     title: "Lolar Shon's Gourmet",
     width: 828,

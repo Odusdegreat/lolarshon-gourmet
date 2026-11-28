@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { ArrowLeft, Minus, Plus, Send, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import { Sheet, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetTitle } from "@/components/ui/sheet";
@@ -30,6 +31,7 @@ function FieldError({ id, message }: { id: string; message?: string }) {
 }
 
 export function CartSheet() {
+  const router = useRouter();
   const { lines, count, subtotal, open, setOpen, setQuantity, remove, clear } = useCart();
   const [step, setStep] = useState<"cart" | "details">("cart");
   const [fulfilment, setFulfilment] = useState<Fulfilment>("pickup");
@@ -42,6 +44,15 @@ export function CartSheet() {
   function handleOpenChange(next: boolean) {
     setOpen(next);
     if (!next) setStep("cart");
+  }
+
+  function handleRemove(itemId: string) {
+    const removingLastItem = lines.length === 1;
+    remove(itemId);
+    if (removingLastItem) {
+      handleOpenChange(false);
+      router.push("/#featured-menu");
+    }
   }
 
   function validate(): Errors {
@@ -100,7 +111,7 @@ export function CartSheet() {
             <p className="font-serif text-lg">Your order is empty</p>
             <p className="max-w-xs text-sm text-muted-foreground">Add dishes, cakes or drinks from the menu to start an order.</p>
             <Button asChild onClick={() => handleOpenChange(false)}>
-              <Link href="/menu/food">Browse the menu</Link>
+              <Link href="/#featured-menu">Return to Featured from the Menu</Link>
             </Button>
           </div>
         ) : (
@@ -115,7 +126,7 @@ export function CartSheet() {
                         <p className="font-serif leading-snug font-semibold">{item.name}</p>
                         <button
                           type="button"
-                          onClick={() => remove(item.id)}
+                          onClick={() => handleRemove(item.id)}
                           className="-mt-1 -mr-1 inline-flex size-9 shrink-0 items-center justify-center rounded-md text-muted-foreground hover:bg-secondary hover:text-destructive"
                           aria-label={`Remove ${item.name}`}
                         >

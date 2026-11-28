@@ -56,13 +56,14 @@ export function MenuBrowser({ section, items }: { section: MenuSectionConfig; it
   const params = useSearchParams();
   const [query, setQuery] = useState("");
   const requested = params.get("category");
+  const requestedItem = params.get("item");
   const active = section.categories.some((c) => c.id === requested) ? (requested as string) : "all";
 
   useEffect(() => {
-    const targetId = decodeURIComponent(window.location.hash.slice(1));
+    const targetId = requestedItem ? `menu-${requestedItem}` : decodeURIComponent(window.location.hash.slice(1));
     if (!targetId) return;
     document.getElementById(targetId)?.scrollIntoView({ block: "start" });
-  }, [active]);
+  }, [active, requestedItem]);
 
   const selectCategory = (id: string) => {
     const search = new URLSearchParams(params.toString());

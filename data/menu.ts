@@ -31,7 +31,7 @@ export const menuSections: Record<MenuSection, MenuSectionConfig> = {
   beverages: {
     slug: "beverages",
     title: "Beverages",
-    description: "Browse drinks in Surulere, from zobo, palm wine, juices and soft drinks to tea, coffee and energy drinks at Lolar Shon's Gourmet.",
+    description: "Zobo, palm wine, soft drinks, juices, local refreshers, tea, coffee and energy drinks.",
     categories: [
       { id: "beverages", label: "Soft Drinks & Water" },
       { id: "beverage-refreshments", label: "Juices & Refreshments" },
@@ -42,7 +42,7 @@ export const menuSections: Record<MenuSection, MenuSectionConfig> = {
   mixology: {
     slug: "mixology",
     title: "Bar & Mixology",
-    description: "Explore cocktails, mocktails, beers, wines and spirits at the Lolar Shon's Gourmet bar in Surulere, Lagos, including Mojitos, Margaritas and Pina Coladas.",
+    description: "Find the best cocktails and mocktails in Surulere, including Mojitos, Margaritas, Pina Coladas, beers, wines and spirits.",
     categories: [
       { id: "mixology-cocktails", label: "Cocktails" },
       { id: "mixology-mocktails", label: "Mocktails" },
@@ -87,13 +87,13 @@ export const menuItems: MenuItem[] = [
   { id: "egg-mayo-salad", name: "Egg Mayo Salad", description: "Chopped egg mixed with creamy mayonnaise for a simple, savoury salad.", price: 8000, section: "food", category: "salad-dishes", image: "/images/menu/mayo-salad.jpg", orderable: true },
 
   // Platter
-  { id: "mini-platter", name: "Mini Platter", description: "Yam chips, plantain, sausages, and goat meat, served with ketchup and pepper sauce.", price: 15000, section: "food", category: "platter", image: "", orderable: true },
+  { id: "mini-platter", name: "Mini Platter", description: "Yam chips, plantain, sausages, and goat meat, served with ketchup and pepper sauce.", price: 15000, section: "food", category: "platter", image: "/images/menu/mini-platter.jpeg", orderable: true },
   { id: "gourmet-special", name: "Gourmet Special", description: "Yam chips, plantain, sausages, prawns, and spring rolls, served with ketchup and pepper sauce.", price: 25000, section: "food", category: "platter", image: "", orderable: true },
-  { id: "exotic-platter", name: "Exotic Platter", description: "Plantain, french fries, sausages, goat meat, crab, and prawns, served with ketchup and pepper sauce.", price: 30000, section: "food", category: "platter", image: "/images/menu/exotic-platter.webp", orderable: true },
+  { id: "exotic-platter", name: "Exotic Platter", description: "Plantain, french fries, sausages, goat meat, crab, and prawns, served with ketchup and pepper sauce.", price: 30000, section: "food", category: "platter", image: "/images/menu/exotic-platter.jpg", orderable: true },
   { id: "assorted-starters", name: "Assorted Starters", description: "French fries, plantain, fried gizzard skewers, prawns, samosas, spring rolls, and chicken wings.", price: 50000, section: "food", category: "platter", image: "", orderable: true },
 
   // Lolar shon [ls] specials
-  { id: "ls-pasta-special", name: "Ls Pasta Special", description: "Macaroni and spaghetti mixed with vegetables, goat meat, and tomato chilli sauce.", price: 15000, section: "food", category: "ls-specials", image: "", orderable: true },
+  { id: "ls-pasta-special", name: "Ls Pasta Special", description: "Macaroni and spaghetti mixed with vegetables, goat meat, and tomato chilli sauce.", price: 15000, section: "food", category: "ls-specials", image: "/images/menu/macaroni-set.jpeg", orderable: true },
   { id: "ls-gourmet-special", name: "Gourmet Special", description: "Crispy chicken served with green salad, rice, and pepper sauce.", price: 20000, section: "food", category: "ls-specials", image: "", orderable: true },
   { id: "ls-chilli-goat-meat-rice", name: "Ls chilli goat meat rice", description: "Diced chilli goat meat with stir-fried basmati rice, vegetables, and eggs.", price: 15000, section: "food", category: "ls-specials", image: "", orderable: true },
   { id: "irish-vegetables-potatoe-turkey-curry", name: "Irish Vegetables Potatoe in Turkey Curry Sauce", description: "Irish potatoes boiled with vegetables and turkey in a curry sauce.", price: 15000, section: "food", category: "ls-specials", image: "", orderable: true },
@@ -184,8 +184,8 @@ export const menuItems: MenuItem[] = [
   { id: "power-horse", name: "Power Horse", description: "A chilled Power Horse energy drink.", price: 2000, section: "beverages", category: "beverage-energy", image: "/images/menu/powerhorse.cutout.png", orderable: true },
 
   // Mixology (Cocktails & Mocktails)
-  { id: "hibiscus-spritz", name: "Hibiscus Spritz", ingredients: "Hibiscus, sparkling mixer", description: "A sparkling cocktail with bright, floral hibiscus notes.", price: 4500, section: "mixology", category: "mixology-cocktails", image: "/images/menu/zobo-juice.webp", orderable: true },
-  { id: "mango-mule", name: "Mango Mule", ingredients: "Mango, ginger", description: "A lively mango cocktail with a mule-inspired ginger kick.", price: 5500, section: "mixology", category: "mixology-cocktails", image: "/images/menu/mangoo-mule.webp", orderable: true },
+  { id: "hibiscus-spritz", name: "Hibiscus Spritz", ingredients: "Hibiscus, sparkling mixer", description: "A sparkling cocktail with bright, floral hibiscus notes.", price: 4500, section: "mixology", category: "mixology-cocktails", image: "/images/menu/zobo-juice.jpg", orderable: true },
+  { id: "mango-mule", name: "Mango Mule", ingredients: "Mango, ginger", description: "A lively mango cocktail with a mule-inspired ginger kick.", price: 5500, section: "mixology", category: "mixology-cocktails", image: "/images/menu/mangoo-mule.jpg", orderable: true },
   { id: "lagos-sunset", name: "Lagos Sunset", ingredients: "Fruit blend", description: "A vibrant, fruit-forward cocktail inspired by a Lagos sunset.", price: 6000, section: "mixology", category: "mixology-cocktails", image: "/images/menu/lagos-sunset.jpg", orderable: true },
   { id: "spiced-old-fashioned", name: "Spiced Old Fashioned", ingredients: "Whisky, spices, bitters", description: "A classic whisky cocktail with warming spice and bittersweet notes.", price: 6500, section: "mixology", category: "mixology-cocktails", image: "/images/menu/old-spiced.webp", orderable: true },
   // Cocktails
