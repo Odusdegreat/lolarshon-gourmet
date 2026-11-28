@@ -89,7 +89,7 @@ export const menuItems: MenuItem[] = [
   // Platter
   { id: "mini-platter", name: "Mini Platter", description: "Yam chips, plantain, sausages, and goat meat, served with ketchup and pepper sauce.", price: 15000, section: "food", category: "platter", image: "/images/menu/mini-platter.jpeg", orderable: true },
   { id: "gourmet-special", name: "Gourmet Special", description: "Yam chips, plantain, sausages, prawns, and spring rolls, served with ketchup and pepper sauce.", price: 25000, section: "food", category: "platter", image: "", orderable: true },
-  { id: "exotic-platter", name: "Exotic Platter", description: "Plantain, french fries, sausages, goat meat, crab, and prawns, served with ketchup and pepper sauce.", price: 30000, section: "food", category: "platter", image: "/images/menu/exotic-platter.jpg", orderable: true },
+  { id: "exotic-platter", name: "Exotic Platter", description: "Plantain, french fries, sausages, goat meat, crab, and prawns, served with ketchup and pepper sauce.", price: 30000, section: "food", category: "platter", image: "/images/menu/small-chops-platter.jpeg", orderable: true },
   { id: "assorted-starters", name: "Assorted Starters", description: "French fries, plantain, fried gizzard skewers, prawns, samosas, spring rolls, and chicken wings.", price: 50000, section: "food", category: "platter", image: "", orderable: true },
 
   // Lolar shon [ls] specials
