@@ -6,6 +6,7 @@ import { groq } from "next-sanity";
 import { draftMode } from "next/headers";
 import type { BlogPost } from "@/types";
 import { getDraftClient, sanityClient, sanityImageUrl } from "@/sanity/lib/client";
+import { normalizeBlogSlug } from "@/lib/blog-slug";
 
 type SanityBlogPost = {
   _id: string;
@@ -20,7 +21,7 @@ type SanityBlogPost = {
     biography?: string;
     profileImage?: SanityImageSource | null;
   } | null;
-  categories: { _id: string; name: string; slug: string }[];
+  categories: ({ _id: string; name: string; slug: string } | null)[] | null;
   tags: string[];
   seo?: {
     title?: string;
@@ -63,16 +64,19 @@ const draftPostsQuery = groq`*[_type == "blogPost"] | order(featured desc, publi
 
 const publishedPostQuery = groq`*[
   _type == "blogPost" &&
-  slug.current == $slug &&
+  slug.current in $slugVariants &&
   !(_id in path("drafts.**")) &&
   defined(publishedAt) &&
   publishedAt <= now()
 ][0] ${postProjection}`;
 
-const draftPostQuery = groq`*[_type == "blogPost" && slug.current == $slug][0] ${postProjection}`;
+const draftPostQuery = groq`*[_type == "blogPost" && slug.current in $slugVariants][0] ${postProjection}`;
 
 function mapPost(document: SanityBlogPost): BlogPost {
   const body = document.body ?? [];
+  const categories = (document.categories ?? []).filter(
+    (category): category is NonNullable<typeof category> => category !== null,
+  );
   const bodyMarkdown = document.bodyMarkdown?.trim() ?? "";
   const articleText = body.length
     ? toPlainText(body)
@@ -84,12 +88,12 @@ function mapPost(document: SanityBlogPost): BlogPost {
 
   return {
     id: document._id,
-    slug: document.slug,
+    slug: normalizeBlogSlug(document.slug) ?? document.slug,
     title: document.title?.trim() || "Untitled draft",
     excerpt: document.excerpt ?? "",
     date: document.publishedAt ?? document._updatedAt,
-    category: document.categories?.[0]?.name ?? "Article",
-    categories: document.categories ?? [],
+    category: categories[0]?.name ?? "Article",
+    categories,
     tags: document.tags ?? [],
     image: sanityImageUrl(document.featuredImage) ?? "/images/logo.png",
     imageAlt: document.featuredImage?.alt?.trim() || document.title?.trim() || "Featured article image",
@@ -120,7 +124,7 @@ export async function getBlogPost(slug: string, preview = false): Promise<BlogPo
   const client = preview ? getDraftClient() : sanityClient;
   const document = await client.fetch<SanityBlogPost | null>(
     preview ? draftPostQuery : publishedPostQuery,
-    { slug },
+    { slugVariants: [slug, `/blog/${slug}`, ` /blog/${slug}`] },
   );
   return document ? mapPost(document) : null;
 }

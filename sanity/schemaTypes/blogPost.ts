@@ -16,6 +16,7 @@ export const blogPost = defineType({
       name: "slug",
       title: "Slug",
       type: "slug",
+      description: "Use only the URL segment, without a leading /blog/ path.",
       options: { source: "title", maxLength: 96 },
       validation: (rule) => rule.required(),
     }),

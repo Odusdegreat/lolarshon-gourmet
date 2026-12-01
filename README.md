@@ -28,6 +28,8 @@ Copy `.env.example` to `.env.local` and set the Sanity project settings. `SANITY
 
 Sign in to `/studio` with a Sanity account that has access to project `7914q9uo`. Studio permissions are managed by Sanity; this application does not implement a separate login. Add the website origin to the Sanity project's CORS origins, with credentials enabled for Presentation Tool previews.
 
+Use only the URL segment in a blog post's slug (for example, `pre-club-hangout-surulere-lagos`), without a leading `/blog/` path. The frontend also normalizes older path-prefixed values when resolving article URLs.
+
 Configure a Sanity webhook to send POST requests to `/api/sanity/webhook`, use the same secret as `SANITY_WEBHOOK_SECRET`, and include `_id`, `_type`, and `slug` in the payload. For reliable slug invalidation on updates/deletes, use a projection equivalent to `"slug": coalesce(after().slug.current, before().slug.current)`. The endpoint validates Sanity's request signature, ignores draft document changes, and revalidates the blog listing, the affected article, and the sitemap for published document changes.
 
 The Next.js App Router supports Route Handlers, so webhook revalidation is implemented. The repository does not identify a production hosting provider; confirm that the deployment supports Next.js Route Handlers and permits the configured webhook URL.

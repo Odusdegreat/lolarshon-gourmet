@@ -1,15 +1,13 @@
 import { revalidatePath } from "next/cache";
 import { parseBody } from "next-sanity/webhook";
 import { NextRequest, NextResponse } from "next/server";
+import { normalizeBlogSlug } from "@/lib/blog-slug";
 
 type SanityWebhookPayload = {
   _id?: string;
   _type?: string;
   slug?: string | { current?: string };
 };
-
-const safeSlug = (slug: unknown): slug is string =>
-  typeof slug === "string" && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug);
 
 export async function POST(request: NextRequest) {
   const secret = process.env.SANITY_WEBHOOK_SECRET;
@@ -46,8 +44,9 @@ export async function POST(request: NextRequest) {
 
   const slugValue =
     typeof parsed.body.slug === "string" ? parsed.body.slug : parsed.body.slug?.current;
-  if (safeSlug(slugValue)) {
-    revalidatePath(`/blog/${slugValue}`);
+  const slug = normalizeBlogSlug(slugValue);
+  if (slug) {
+    revalidatePath(`/blog/${slug}`);
   }
 
   return NextResponse.json({ revalidated: true });
