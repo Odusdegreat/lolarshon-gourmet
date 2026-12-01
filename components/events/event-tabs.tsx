@@ -39,7 +39,7 @@ const events = [
         src: "/images/menu/sing-white.MP4",
         poster: "/images/menu/sing-white.jpeg",
         alt: "Guests enjoying Shaggy karaoke at Lolar Shon's Gourmet",
-        caption: "A Shaggy karaoke moment at Lolar Shon's Gourmet.",
+        caption: "Guests share a lively karaoke moment at Lolar Shon's Gourmet.",
       },
     ],
   },

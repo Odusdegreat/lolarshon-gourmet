@@ -104,7 +104,7 @@ export const menuItems: MenuItem[] = [
   { id: "Shrimp Alfredo Pasta", name: "Shrimp Alfredo Pasta", description: "Pasta with shrimp in a rich, creamy Alfredo-style sauce.", price: 20000, section: "food", category: "pastas-noodles-dishes", image: "/images/menu/Shrimp-pasta.jpg", orderable: true },
   { id: "Singapore Noodles", name: "Singapore Noodles", description: "Stir-fried noodles prepared Singapore-style.", price: 20000, section: "food", category: "pastas-noodles-dishes", image: "/images/menu/singapore-noodles.jpg", orderable: true },
  { id: "Jollof Spaghetti", name: "Jollof Spaghetti", description: "Spaghetti cooked in a savoury, tomato-based jollof sauce.", price: 15000, section: "food", category: "pastas-noodles-dishes", image: "/images/menu/jollof-spags.jpeg", orderable: true },
-{ id: "Noodles & Eggs", name: "Noodles & Eggs", description: "Seasoned noodles served with eggs for a quick, filling meal.", price: 4500, section: "food", category: "pastas-noodles-dishes", image: "/images/menu/indomie-egg.webp", orderable: true },
+{ id: "Noodles & Eggs", name: "Noodles & Eggs", description: "Seasoned noodles served with eggs for a quick, filling meal.", price: 4500, section: "food", category: "pastas-noodles-dishes", image: "/images/menu/indomie-new.jpeg", orderable: true },
   
 // Rice meal
   { id: "ofada-rice", name: "Ofada Rice", description: "Aromatic ofada rice with traditional sauce.", price: 15000, section: "food", category: "rice-meal", image: "/images/menu/ofada-rice.jpg", orderable: true },
@@ -266,7 +266,7 @@ export const menuItems: MenuItem[] = [
   // Tequila
   { id: "omealca-blanco-blue", name: "Omelca Blanco (Blue)", description: "A crisp blanco tequila, suited to sipping or mixing into cocktails.", price: 45000, section: "mixology", category: "mixology-spirits", image: "/images/menu/omelca-blue.webp", orderable: true },
   { id: "omealca-blanco-dark-chocolate", name: "Omelca Blanco (Dark Chocolate)", description: "A smooth chocolate-flavoured tequila liqueur, served chilled or over ice.", price: 50000, section: "mixology", category: "mixology-spirits", image: "/images/menu/omelca-black.cutout.png", orderable: true },
-  { id: "shot-tequila", name: "Tequila Shot", description: "A shot of tequila, served ready to enjoy.", price: 4000, section: "mixology", category: "mixology-spirits", image: "/images/menu/tequila-shotS.jpg", orderable: true },
+  { id: "shot-tequila", name: "Tequila Shot", description: "A shot of tequila, served ready to enjoy.", price: 4000, section: "mixology", category: "mixology-spirits", image: "/images/menu/tequila-shots-new.jpeg", orderable: true },
   { id: "shot-vodka", name: "Vodka Shot", description: "A shot of vodka, served chilled.", price: 3000, section: "mixology", category: "mixology-spirits", image: "/images/menu/vodka-shots.jpg", orderable: true },
 ];
 

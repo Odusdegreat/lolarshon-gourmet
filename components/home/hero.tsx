@@ -45,10 +45,10 @@ export function Hero() {
       { scale: [0.95, 1], translateY: [10, 0] }
     );
 
-    // Staggered text entrance: brand label, headline, description, CTA
+    // Staggered text entrance: brand label, headline, tagline, CTA
     timeline.add(
       heroRef.current.querySelectorAll(
-        "p.text-brand, h1.text-4xl, p.text-muted-foreground, div.mt-8.flex.flex-col.gap-3.sm\\:flex-row",
+        "[data-hero-copy], div.mt-8.flex.flex-col.gap-3.sm\\:flex-row",
       ),
       { opacity: [0, 1], translateY: [20, 0] },
       0.15
@@ -63,28 +63,20 @@ export function Hero() {
     <section className="relative overflow-hidden bg-secondary">
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-12 sm:py-16 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:px-8 lg:py-24">
         <div>
-          <p className="mb-5 text-sm font-medium tracking-wide text-brand">
-            Nigerian & International Cuisine · Cocktails · Surulere, Lagos
+        <div className="text-center">
+          <p data-hero-copy className="mb-3 text-xl font-medium tracking-[0.35em] text-champagne sm:text-2xl">
+            WELCOME TO
           </p>
-          <h1 className="text-4xl leading-[1.1] font-semibold sm:text-5xl lg:text-6xl">
-            Lolar Shon&apos;s <span className="text-brand">Gourmet:</span> Restaurant <span className="text-champagne">&amp; Hangout Spot</span>
+          <h1 data-hero-copy className="text-5xl leading-[1.1] font-bold text-brand sm:text-6xl lg:text-[3.25rem]">
+            Lolar Shon&apos;s Gourmet
           </h1>
-          <div className="mt-6 max-w-lg space-y-3 text-base leading-relaxed text-muted-foreground sm:text-lg">
-            <p>
-              Discover exceptional dining and a vibrant hangout at Lolar Shon’s Gourmet in Surulere, Lagos, where authentic Nigerian flavours meet exquisite intercontinental cuisine.
-            </p>
-            <p>
-              Enjoy freshly prepared gourmet dishes, refreshing drinks, cocktails, alcoholic beverages, exciting games and talented DJs spinning dynamic mixes across diverse music genres in a relaxed, welcoming atmosphere.
-            </p>
-            <p>
-              Perfect for casual hangouts, memorable meals, pre-club nights out, special celebrations and corporate events, we combine great food, drinks, music and entertainment for unforgettable experiences.
-            </p>
-            <p>
-              Takeaway and catering available, with delivery subject to location confirmation.
-            </p>
-            <p>
-              Looking for places to eat in Lagos? Visit us in Surulere for a meal, cocktails or a relaxed group hangout.
-            </p>
+          <div className="mx-auto mt-5 h-1 w-80 max-w-full bg-champagne" aria-hidden="true" />
+          <h2 data-hero-copy className="mt-4 font-sans text-3xl leading-tight font-bold text-champagne sm:text-4xl">
+            Restaurant &amp; Hangout Spot
+          </h2>
+          <p data-hero-copy className="mt-8 font-sans text-xl leading-relaxed text-brand italic sm:text-2xl">
+            Great Food. Great Vibes. Unforgettable Moments.
+          </p>
           </div>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button asChild size="lg">
