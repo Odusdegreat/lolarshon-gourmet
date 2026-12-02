@@ -33,7 +33,7 @@ export default async function BlogManagerLoginPage() {
               <li><code>BLOG_MANAGER_PASSWORD</code> (at least 8 characters)</li>
               <li><code>BLOG_MANAGER_SESSION_SECRET</code> (at least 32 characters)</li>
             </ul>
-            <p className="mt-3 text-muted-foreground">Set both as server-only environment variables, then redeploy.</p>
+            <p className="mt-3 text-muted-foreground">In Vercel, set both as server-only variables under Project Settings &gt; Environment Variables for Production, then redeploy.</p>
           </div>
         )}
         <Link href="/blog" className="mt-6 inline-block text-sm text-brand underline underline-offset-4">

@@ -29,6 +29,9 @@ function AuthenticationSetupMessage() {
         Admin access is locked until the server has a <code>BLOG_MANAGER_PASSWORD</code> of at least 8 characters and a
         <code> BLOG_MANAGER_SESSION_SECRET</code> containing at least 32 characters.
       </p>
+      <p className="mt-3 text-sm leading-6 text-muted-foreground">
+        In Vercel, add both as server-only variables under Project Settings &gt; Environment Variables for Production, then redeploy.
+      </p>
     </div>
   );
 }

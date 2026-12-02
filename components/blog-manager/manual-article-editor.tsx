@@ -176,7 +176,7 @@ function ArticleToolbar({ onAddImage, uploading }: { onAddImage: () => void; upl
       <button type="button" className={toolbarButton} onClick={() => send({ type: "list item.toggle", listItem: "bullet" })}><List aria-hidden className="size-4" />Bullets</button>
       <button type="button" className={toolbarButton} onClick={() => send({ type: "list item.toggle", listItem: "number" })}><ListOrdered aria-hidden className="size-4" />Numbered</button>
       <button type="button" className={toolbarButton} onClick={addLink}><Link2 aria-hidden className="size-4" />Link</button>
-      <button type="button" className={toolbarButton} onClick={onAddImage} disabled={uploading}><ImagePlus aria-hidden className="size-4" />{uploading ? "Uploading…" : "Image"}</button>
+      <button type="button" className={toolbarButton} aria-label="Add inline image" onClick={onAddImage} disabled={uploading}><ImagePlus aria-hidden className="size-4" />{uploading ? "Uploading…" : "Inline image"}</button>
       {linkError && <p role="alert" className="basis-full text-sm text-destructive">{linkError}</p>}
     </div>
   );
@@ -440,7 +440,7 @@ export function ManualArticleEditor({
         <section className="overflow-hidden rounded-xl border border-champagne/50 bg-card">
           <div className="border-b p-5">
             <h2 className="font-semibold">Article content</h2>
-            <p className="mt-1 text-sm text-muted-foreground">Format paragraphs, headings, lists, links, quotes, and images.</p>
+            <p className="mt-1 text-sm text-muted-foreground">Place the cursor where a photo should appear, then add inline images as often as needed.</p>
           </div>
           {!preview ? (
             <>

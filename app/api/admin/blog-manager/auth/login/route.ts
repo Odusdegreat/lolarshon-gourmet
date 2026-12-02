@@ -12,7 +12,7 @@ export async function POST(request: NextRequest) {
   }
   if (!isBlogManagerAuthConfigured()) {
     return NextResponse.json(
-      { error: "Set a 16-character BLOG_MANAGER_PASSWORD and a 32-character BLOG_MANAGER_SESSION_SECRET on the server." },
+      { error: "Set a BLOG_MANAGER_PASSWORD of at least 8 characters and a BLOG_MANAGER_SESSION_SECRET of at least 32 characters on the server." },
       { status: 503 },
     );
   }

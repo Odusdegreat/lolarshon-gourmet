@@ -36,8 +36,8 @@ const events = [
       },
       {
         type: "video",
-        src: "/images/menu/sing-white.MP4",
-        poster: "/images/menu/sing-white.jpeg",
+        src: "/images/menu/sing-white.mp4",
+        poster: "/images/menu/sing-white-pics.jpeg",
         alt: "Guests enjoying Shaggy karaoke at Lolar Shon's Gourmet",
         caption: "Guests share a lively karaoke moment at Lolar Shon's Gourmet.",
       },

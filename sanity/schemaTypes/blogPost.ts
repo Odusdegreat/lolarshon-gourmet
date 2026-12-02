@@ -46,7 +46,7 @@ export const blogPost = defineType({
     defineField({
       name: "body",
       title: "Article body (Portable Text)",
-      description: "Write the article as movable text, headings, links, lists, and inline images.",
+      description: "Write text, headings, links, and lists, and insert as many inline images as needed.",
       type: "array",
       of: [
         {
