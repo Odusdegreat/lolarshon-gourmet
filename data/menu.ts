@@ -115,9 +115,9 @@ export const menuItems: MenuItem[] = [
   { id: "fried rice with choices", name: "Fried Rice with Choices", description: "Choose your preferred proteins for a customized fried rice experience.", price: 20000, section: "food", category: "rice-meal", image: "/images/menu/fried-rice-with-choices.jpeg", orderable: true },
   { id: "mixed feelings experience", name: "Mixed Feelings Experience", description: "Party jollof rice with assorted proteins.", price: 30000, section: "food", category: "rice-meal", image: "/images/menu/mixed-feelings-experience.jpeg", orderable: true },
  // Grills
-  { id: "barbecue-chicken", name: "Barbecue Chicken", description: "Chicken prepared with barbecue seasoning and grilled for a smoky finish.", price: 5000, section: "food", category: "grills", image: "/images/menu/barbeque-chickens.jpeg", orderable: true },
-  { id: "grilled-catfish", name: "Grilled Catfish", description: "Catfish grilled and served as a hearty seafood dish.", price: 10000, section: "food", category: "grills", image: "/images/menu/grilled-catfish.jpg", orderable: true },
-  { id: "grilled-croaker", name: "Grilled Croaker", description: "Croaker fish grilled for a savoury, smoky finish.", price: 15000, section: "food", category: "grills", image: "/images/menu/croaker-fish.jpg", orderable: true },
+  { id: "barbecue-chicken", name: "Barbecue Chicken", description: "Chicken prepared with barbecue seasoning and grilled for a smoky finish.", price: 6000, section: "food", category: "grills", image: "/images/menu/barbeque-chickens.jpeg", orderable: true },
+  { id: "grilled-catfish", name: "Grilled Catfish", description: "Catfish grilled and served as a hearty seafood dish.", price: 15000, section: "food", category: "grills", image: "/images/menu/grilled-catfish.jpg", orderable: true },
+  { id: "grilled-croaker", name: "Grilled Croaker", description: "Croaker fish grilled for a savoury, smoky finish.", price: 17000, section: "food", category: "grills", image: "/images/menu/croaker-fish.jpg", orderable: true },
 { id: "barbecue-turkey", name: "Barbecue Turkey", description: "Turkey prepared with barbecue seasoning and cooked until tender.", price: 8000, section: "food", category: "grills", image: "/images/menu/barbecue-turkey.jpg", orderable: true },
 
 
@@ -133,7 +133,7 @@ export const menuItems: MenuItem[] = [
   { id: "goat meat pepper soup", name: "Goat Meat Pepper Soup", description: "Goat meat simmered in a warming, peppery soup.", price: 8000, section: "food", category: "africana", image: "/images/menu/goat.jpg", orderable: true },
    { id: "Take away", name: "Take Away", description: "A freshly prepared meal packed to enjoy on the go.", price: 1000, section: "food", category: "africana", image: "/images/menu/take-away.jpg", orderable: true },
     { id: "oha soup with swallow", name: "Oha Soup With Swallow", description: "Traditional oha soup served with swallow.", price: 20000, section: "food", category: "africana", image: "/images/menu/oha-soup-with-swallow.jpeg", orderable: true },
-     { id: "croacker fish pepper soup", name: "Croacker Fish Pepper Soup", description: "Croaker fish simmered in a spicy pepper soup broth.", price: 17000, section: "food", category: "africana", image: "/images/menu/croaker-fish-pepper-soups.jpeg", orderable: true },
+     { id: "croacker fish pepper soup", name: "Croacker Fish Pepper Soup", description: "Croaker fish simmered in a spicy pepper soup broth.", price: 15000, section: "food", category: "africana", image: "/images/menu/croaker-fish-pepper-soups.jpeg", orderable: true },
       { id: "catfish pepper soup", name: "Catfish Pepper Soup", description: "Catfish simmered in a warming, peppery broth.", price: 15000, section: "food", category: "africana", image: "/images/menu/cat-fish-pepper-soup.jpg", orderable: true },
   
 
@@ -152,7 +152,8 @@ export const menuItems: MenuItem[] = [
   { id: "big hollandia yogort", name: "Big Hollandia Yogurt", description: "A large serving of Hollandia yoghurt, best enjoyed chilled.", price: 3000, section: "beverages", category: "beverage-refreshments", image: "/images/menu/big-hollanidia-yogurt.cutout.png", orderable: true },
  { id: "big chivita juice", name: "Big Chivita Juice", description: "A large serving of chilled Chivita fruit juice.", price: 3000, section: "beverages", category: "beverage-refreshments", image: "/images/menu/big-chivita-juice.cutout.png", orderable: true },
  { id: "small chivita juice", name: "Small Chivita Juice", description: "A small serving of chilled Chivita fruit juice.", price: 1500, section: "beverages", category: "beverage-refreshments", image: "/images/menu/small-chivita.cutout.png", orderable: true },
- { id: "mixed fruit or cranberry jug", name: "Mixed Fruit or Cranberry Jug", description: "A sharing jug of mixed-fruit or cranberry refreshment.", price: 10000, section: "beverages", category: "beverage-refreshments", image: "/images/menu/crans.cutout.png", orderable: true },
+ { id: "cranberry-juice", name: "Cranberry Juice", description: "A refreshing cranberry juice, served chilled.", price: 10000, section: "beverages", category: "beverage-refreshments", image: "/images/menu/crans.jpg", orderable: true },
+ { id: "mixed fruit or cranberry jug", name: "Mixed Fruit or Cranberry Jug", description: "A sharing jug of mixed-fruit or cranberry refreshment.", price: 20000, section: "beverages", category: "beverage-refreshments", image: "/images/menu/crans.cutout.png", orderable: true },
  { id: "small 5alive pulpy", name: "Small 5alive Pulpy", description: "A small, chilled 5Alive Pulpy fruit drink.", price: 1500, section: "beverages", category: "beverage-refreshments", image: "/images/menu/small-pulpy.cutout.png", orderable: true },
  { id: "Schwepps", name: "House Iced Tea", description: "House-brewed iced tea served chilled.", price: 1500, section: "beverages", category: "beverage-tea-coffee", image: "/images/menu/Iced-Tea.jpg", orderable: true },
  { id: "maltina", name: "Maltina", description: "A chilled malt drink with a smooth, rich taste.", price: 1200, section: "beverages", category: "beverages", image: "/images/menu/maltina.cutout.png", orderable: true },
