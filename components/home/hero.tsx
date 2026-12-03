@@ -6,6 +6,7 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Photo } from "@/components/shared/photo";
 import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
+import { MapPin, Sparkles } from "lucide-react";
 import * as anime from "animejs";
 
 const heroPhotos = [
@@ -63,20 +64,37 @@ export function Hero() {
     <section className="relative overflow-hidden bg-secondary">
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-12 sm:py-16 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:px-8 lg:py-24">
         <div>
-        <div className="text-center">
-          <p data-hero-copy className="mb-3 text-xl font-medium tracking-[0.35em] text-champagne sm:text-2xl">
-            WELCOME TO
-          </p>
-          <h1 data-hero-copy className="text-5xl leading-[1.1] font-bold text-brand sm:text-6xl lg:text-[3.25rem]">
-            Lolar Shon&apos;s Gourmet
-          </h1>
-          <div className="mx-auto mt-5 h-1 w-80 max-w-full bg-champagne" aria-hidden="true" />
-          <h2 data-hero-copy className="mt-4 font-sans text-3xl leading-tight font-bold text-champagne sm:text-4xl">
-            Restaurant &amp; Hangout Spot
-          </h2>
-          <p data-hero-copy className="mt-8 font-sans text-xl leading-relaxed text-brand italic sm:text-2xl">
-            Great Food. Great Vibes. Unforgettable Moments.
-          </p>
+          <div className="text-center">
+            <p data-hero-copy className="mb-3 flex items-center justify-center gap-4 text-xl font-medium tracking-[0.35em] text-champagne sm:text-2xl">
+              <span className="h-px w-12 bg-champagne sm:w-16" aria-hidden="true" />
+              WELCOME TO
+              <span className="h-px w-12 bg-champagne sm:w-16" aria-hidden="true" />
+            </p>
+            <h1 data-hero-copy className="text-5xl leading-[1.1] font-bold text-brand sm:text-6xl lg:text-[3.25rem]">
+              Lolar Shon’s Gourmet
+            </h1>
+            <div className="relative mx-auto mt-5 flex max-w-xl items-center justify-center" aria-hidden="true">
+              <span className="h-1 flex-1 bg-champagne" />
+              <Sparkles className="mx-2 size-7 shrink-0 fill-champagne text-champagne" />
+              <span className="h-1 flex-1 bg-champagne" />
+            </div>
+            <h2 data-hero-copy className="mt-2 font-sans text-3xl leading-tight font-bold text-champagne sm:text-4xl">
+              Restaurant &amp; Hangout Spot
+            </h2>
+            <p data-hero-copy className="mt-3 flex items-center justify-center gap-4 font-sans text-xl font-medium text-champagne sm:text-2xl">
+              <span className="h-px w-12 bg-champagne sm:w-16" aria-hidden="true" />
+              <MapPin aria-hidden="true" className="size-7 shrink-0" />
+              Surulere, Lagos
+              <span className="h-px w-12 bg-champagne sm:w-16" aria-hidden="true" />
+            </p>
+            <p data-hero-copy className="mt-3 font-sans text-xl leading-relaxed text-brand italic sm:text-2xl">
+              Great Food. Great Vibes. Unforgettable Moments.
+            </p>
+            <p data-hero-copy className="mt-2 flex items-center justify-center gap-4 font-serif text-lg italic text-champagne sm:text-xl">
+              <span className="h-px w-12 bg-champagne sm:w-16" aria-hidden="true" />
+              Fine dining at it’s best
+              <span className="h-px w-12 bg-champagne sm:w-16" aria-hidden="true" />
+            </p>
           </div>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button asChild size="lg">
