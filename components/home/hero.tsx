@@ -81,11 +81,11 @@ export function Hero() {
             <h2 data-hero-copy className="mt-2 font-sans text-3xl leading-tight font-bold text-champagne sm:text-4xl">
               Restaurant &amp; Hangout Spot
             </h2>
-            <p data-hero-copy className="mt-3 flex items-center justify-center gap-4 font-sans text-xl font-medium text-champagne sm:text-2xl">
-              <span className="h-px w-12 bg-champagne sm:w-16" aria-hidden="true" />
-              <MapPin aria-hidden="true" className="size-7 shrink-0" />
+            <p data-hero-copy className="mt-3 flex flex-nowrap items-center justify-center gap-2 whitespace-nowrap font-sans text-base font-medium text-champagne sm:gap-4 sm:text-2xl">
+              <span className="hidden h-px w-16 bg-champagne sm:block" aria-hidden="true" />
+              <MapPin aria-hidden="true" className="size-5 shrink-0 sm:size-7" />
               Surulere, Lagos
-              <span className="h-px w-12 bg-champagne sm:w-16" aria-hidden="true" />
+              <span className="hidden h-px w-16 bg-champagne sm:block" aria-hidden="true" />
             </p>
             <p data-hero-copy className="mt-3 font-sans text-xl leading-relaxed text-brand italic sm:text-2xl">
               Great Food. Great Vibes. Unforgettable Moments.
