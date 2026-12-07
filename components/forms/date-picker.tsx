@@ -100,7 +100,7 @@ export function DatePicker({ id, name, value = "", onChange, invalid, "aria-desc
                   onClick={() => chooseDay(day)}
                   className={cn(
                     "size-9 cursor-pointer rounded-md text-sm transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring disabled:cursor-not-allowed disabled:opacity-35",
-                    isSelected && "bg-primary font-semibold text-primary-foreground hover:bg-primary/90",
+                    isSelected && "bg-background font-semibold text-foreground hover:bg-secondary",
                     isToday && !isSelected && "border border-champagne text-brand",
                   )}
                 >

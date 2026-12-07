@@ -173,7 +173,7 @@ export function CartSheet() {
                         key={value}
                         className={cn(
                           "flex min-h-11 cursor-pointer items-center justify-center rounded-md border px-3 text-sm font-medium transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ring",
-                          fulfilment === value ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:bg-secondary",
+                          fulfilment === value ? "border-primary bg-background text-foreground" : "bg-card hover:bg-secondary",
                         )}
                       >
                         <input type="radio" name="fulfilment" value={value} checked={fulfilment === value} onChange={() => setFulfilment(value)} className="sr-only" />

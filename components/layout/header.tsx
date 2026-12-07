@@ -47,7 +47,7 @@ export function Header() {
         scrolled ? "border-border bg-background/92 shadow-sm backdrop-blur" : "border-transparent bg-background",
       )}
     >
-      <a href="#main" className="sr-only z-50 rounded-md bg-primary px-4 py-2 text-primary-foreground focus:not-sr-only focus:absolute focus:top-2 focus:left-2">
+      <a href="#main" className="sr-only z-50 rounded-md bg-background px-4 py-2 text-foreground focus:not-sr-only focus:absolute focus:top-2 focus:left-2">
         Skip to content
       </a>
       <div className={cn("mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 transition-[padding] duration-300 lg:px-8", scrolled ? "py-1.5" : "py-3")}>

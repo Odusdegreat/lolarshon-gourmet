@@ -61,7 +61,7 @@ export function GalleryGrid({ entries }: { entries: GalleryEntry[] }) {
             type="button"
             aria-pressed={category === c.id}
             onClick={() => selectCategory(c.id)}
-            className={cn("min-h-11 shrink-0 cursor-pointer rounded-full border px-5 text-sm font-medium transition-[color,background-color,border-color,transform] duration-200 active:scale-[0.98]", category === c.id ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:bg-secondary")}
+            className={cn("min-h-11 shrink-0 cursor-pointer rounded-full border px-5 text-sm font-medium transition-[color,background-color,border-color,transform] duration-200 active:scale-[0.98]", category === c.id ? "border-primary bg-background text-foreground" : "bg-card hover:bg-secondary")}
           >
             {c.label}
           </button>

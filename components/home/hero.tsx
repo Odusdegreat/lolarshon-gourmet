@@ -70,7 +70,7 @@ export function Hero() {
               WELCOME TO
               <span className="h-px w-12 bg-champagne sm:w-16" aria-hidden="true" />
             </p>
-            <h1 data-hero-copy className="text-5xl leading-[1.1] font-bold text-brand sm:text-6xl lg:text-[3.25rem]">
+            <h1 data-hero-copy className="hero-heading text-5xl leading-[1.1] font-bold text-brand sm:text-6xl lg:text-[3.25rem]">
               Lolar Shon’s Gourmet
             </h1>
             <div className="relative mx-auto mt-5 flex max-w-xl items-center justify-center" aria-hidden="true">
@@ -78,7 +78,7 @@ export function Hero() {
               <Sparkles className="mx-2 size-7 shrink-0 fill-champagne text-champagne" />
               <span className="h-1 flex-1 bg-champagne" />
             </div>
-            <h2 data-hero-copy className="mt-2 font-sans text-3xl leading-tight font-bold text-champagne sm:text-4xl">
+            <h2 data-hero-copy className="hero-heading mt-2 font-sans text-3xl leading-tight font-bold text-champagne sm:text-4xl">
               Restaurant &amp; Hangout Spot
             </h2>
             <p data-hero-copy className="mt-3 flex flex-nowrap items-center justify-center gap-2 whitespace-nowrap font-sans text-base font-medium text-champagne sm:gap-4 sm:text-2xl">

@@ -16,7 +16,7 @@ const statusLabels: Record<BlogManagerStatus, string> = {
 };
 
 const statusClasses: Record<BlogManagerStatus, string> = {
-  pending: "border-amber-300 bg-amber-50 text-amber-900",
+  pending: "border-border bg-secondary text-secondary-foreground",
   processing: "border-blue-300 bg-blue-50 text-blue-900",
   draftCreated: "border-champagne bg-accent text-accent-foreground",
   failed: "border-destructive/30 bg-destructive/10 text-destructive",

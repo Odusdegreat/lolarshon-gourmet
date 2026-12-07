@@ -36,7 +36,7 @@ export function BackToTop() {
   return (
     <button
       id="back-to-top"
-      className="fixed bottom-6 right-6 z-30 flex size-14 cursor-pointer items-center justify-center rounded-full bg-primary shadow-lg transition-colors duration-200 hover:bg-primary/90 focus:outline-none focus:ring-3 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background"
+      className="fixed bottom-6 right-6 z-30 flex size-14 cursor-pointer items-center justify-center rounded-full bg-background shadow-lg transition-colors duration-200 hover:bg-secondary focus:outline-none focus:ring-3 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background"
       aria-label="Back to top"
     >
       <svg
@@ -44,7 +44,7 @@ export function BackToTop() {
         viewBox="0 0 24 24"
         className="size-7"
         fill="none"
-        stroke="var(--primary-foreground)"
+        stroke="var(--foreground)"
         strokeLinecap="round"
         strokeLinejoin="round"
         strokeWidth="5"

@@ -135,7 +135,7 @@ export function MenuBrowser({ section, items }: { section: MenuSectionConfig; it
                 onClick={() => selectCategory(c.id)}
                 className={cn(
                   "inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-full border px-5 text-sm font-medium transition-[color,background-color,border-color,transform] duration-200 active:scale-[0.98]",
-                  active === c.id ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:bg-secondary",
+                  active === c.id ? "border-primary bg-background text-foreground" : "bg-card hover:bg-secondary",
                 )}
               >
                 {Icon && (
@@ -143,7 +143,7 @@ export function MenuBrowser({ section, items }: { section: MenuSectionConfig; it
                     aria-hidden
                     className={cn(
                       "size-[18px] shrink-0",
-                      active === c.id ? "text-primary-foreground" : "text-brand",
+                      active === c.id ? "text-foreground" : "text-brand",
                     )}
                   />
                 )}
