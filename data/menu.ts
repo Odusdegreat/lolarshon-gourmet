@@ -94,6 +94,7 @@ export const menuItems: MenuItem[] = [
 
   // Lolar shon [ls] specials
   { id: "ls-pasta-special", name: "Ls Pasta Special", description: "Macaroni and spaghetti mixed with vegetables, goat meat, and tomato chilli sauce.", price: 15000, section: "food", category: "ls-specials", image: "/images/menu/macaroni-set.jpeg", orderable: true },
+  { id: "seafood-boil", name: "Seafood Boil", description: "A seafood boil with eggs, sausages, crab, snails, fish, prawns, and Irish potatoes.", price: 50000, section: "food", category: "ls-specials", image: "/images/menu/seafood-boil.jpeg", orderable: true },
   // { id: "ls-gourmet-special", name: "Gourmet Special", description: "Crispy chicken served with green salad, rice, and pepper sauce.", price: 20000, section: "food", category: "ls-specials", image: "", orderable: true },
   { id: "ls-chilli-goat-meat-rice", name: "Ls chilli goat meat rice", description: "Diced chilli goat meat with stir-fried basmati rice, vegetables, and eggs.", price: 15000, section: "food", category: "ls-specials", image: "/images/menu/ls-chilli-goat.jpeg", orderable: true },
   { id: "irish-vegetables-potatoe-turkey-curry", name: "Irish Vegetables Potatoe in Turkey Curry Sauce", description: "Irish potatoes boiled with vegetables and turkey in a curry sauce.", price: 15000, section: "food", category: "ls-specials", image: "/images/menu/irish-potatoes-sauce.jpeg", orderable: true },
