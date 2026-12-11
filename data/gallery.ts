@@ -37,6 +37,8 @@ export const galleryEntries: GalleryEntry[] = [
   { id: "martell", title: "Martell and cocktails", alt: "Martell and cocktails served at Lolar Shon's Gourmet", category: "drinks", image: "/images/menu/martell.webp" },
   { id: "noodles-table", title: "Noodles at the table", alt: "A serving of noodles on a table at Lolar Shon's Gourmet", category: "food", image: "/images/menu/noodles-table.jpeg" },
   { id: "jollof-henny", title: "Jollof rice and Hennessy", alt: "Jollof rice, plantain and a bottle of Hennessy at Lolar Shon's Gourmet", category: "food", image: "/images/menu/jollof-henny.jpeg" },
+  { id: "rice-set", title: "Rice Set", alt: "A rice set served at Lolar Shon's Gourmet", category: "food", image: "/images/menu/rice-set.jpeg" },
+  { id: "chinese-rice-singapore-noodles-video", title: "Chinese Rice and Singapore Noodles", alt: "A video showcasing Chinese rice and Singapore noodles at Lolar Shon's Gourmet", category: "food", additionalCategories: ["videos"], image: "/images/menu/singapore-noodles.jpg", video: "/images/menu/chineserice-singapore-noodles.mov" },
   { id: "onions-light", title: "Nkwobi", alt: "Nkwobi prepared at Lolar Shon's Gourmet", category: "food", image: "/images/menu/onions-light.webp" },
   { id: "onions", title: "Kitchen ingredients", alt: "Ingredients being prepared in the Lolar Shon's Gourmet kitchen", category: "food", image: "/images/menu/onions.webp" },
   { id: "plantain-roll", title: "Platter", alt: "A platter served at Lolar Shon's Gourmet", category: "food", image: "/images/menu/plantain-roll.webp" },

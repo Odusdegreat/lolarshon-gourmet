@@ -8,7 +8,7 @@ import { SectionHeading } from "@/components/shared/section-heading";
 import { galleryEntries } from "@/data/gallery";
 
 export function GalleryPreview() {
-  const imagePicks = ["noodles-table", "jollof-henny", "g13", "light-tails"].flatMap((id) => {
+  const imagePicks = ["noodles-table", "jollof-henny", "rice-set", "g13", "light-tails"].flatMap((id) => {
     const entry = galleryEntries.find((item) => item.id === id);
     return entry ? [entry] : [];
   });
