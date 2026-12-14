@@ -13,13 +13,13 @@ import { siteConfig } from "@/lib/site-config";
 import { getBlogPosts } from "@/sanity/lib/blog";
 import type { BlogPost } from "@/types";
 
-const homeTitle = "Restaurant, Bar & Lounge in Surulere, Lagos";
+const homeTitle = "Restaurant in Surulere, Lagos";
 
 export const metadata: Metadata = {
   ...buildMetadata({
     title: homeTitle,
     description:
-      "Visit Lolar Shon's Gourmet, a restaurant and hangout in Surulere for Nigerian and intercontinental dishes, cocktails, drinks, games and events. Book a table or ask about delivery availability.",
+      "Visit Lolar Shon's Gourmet in Surulere, Lagos for Nigerian and intercontinental food, seafood and cocktails. Ask about reservations and delivery.",
     path: "/",
   }),
   title: { absolute: `${homeTitle} | ${siteConfig.name}` },
