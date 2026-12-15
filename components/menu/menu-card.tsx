@@ -45,7 +45,10 @@ export function MenuCard({ item }: { item: MenuItem }) {
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
   const itemAnchor = `menu-${itemSlug}`;
-  const categoryHref = `/menu/${item.section}?category=${encodeURIComponent(item.category)}`;
+  const categoryParams = new URLSearchParams({ category: item.category });
+  const searchQuery = searchParams.get("q");
+  if (searchQuery) categoryParams.set("q", searchQuery);
+  const categoryHref = `/menu/${item.section}?${categoryParams.toString()}`;
   const itemHref = `${categoryHref}&item=${encodeURIComponent(itemSlug)}`;
   const isItemSelectedInUrl = searchParams.get("item") === itemSlug;
   const isDetailsOpen = detailsOpen || isItemSelectedInUrl;

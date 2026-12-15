@@ -54,7 +54,7 @@ const categoryIcons: Record<string, LucideIcon> = {
 
 export function MenuBrowser({ section, items }: { section: MenuSectionConfig; items: MenuItem[] }) {
   const params = useSearchParams();
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(() => params.get("q") ?? "");
   const requested = params.get("category");
   const requestedItem = params.get("item");
   const active = section.categories.some((c) => c.id === requested) ? (requested as string) : "all";
@@ -65,15 +65,31 @@ export function MenuBrowser({ section, items }: { section: MenuSectionConfig; it
     document.getElementById(targetId)?.scrollIntoView({ block: "start" });
   }, [active, requestedItem]);
 
+  const updateQuery = (value: string) => {
+    setQuery(value);
+    const search = new URLSearchParams(window.location.search);
+    if (value) {
+      search.set("q", value);
+    } else {
+      search.delete("q");
+    }
+    const queryString = search.toString();
+    window.history.replaceState(
+      null,
+      "",
+      `${window.location.pathname}${queryString ? `?${queryString}` : ""}${window.location.hash}`,
+    );
+  };
+
   const selectCategory = (id: string) => {
-    const search = new URLSearchParams(params.toString());
+    const search = new URLSearchParams(window.location.search);
     if (id === "all") {
       search.delete("category");
     } else {
       search.set("category", id);
     }
     const query = search.toString();
-    window.history.replaceState(null, "", query ? `?${query}` : window.location.pathname);
+    window.history.replaceState(null, "", `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`);
   };
 
   const normalizedQuery = query.trim().toLocaleLowerCase();
@@ -100,7 +116,7 @@ export function MenuBrowser({ section, items }: { section: MenuSectionConfig; it
           id="menu-search"
           type="search"
           value={query}
-          onChange={(event) => setQuery(event.target.value)}
+          onChange={(event) => updateQuery(event.target.value)}
           placeholder="Search all menus..."
           autoComplete="off"
           className="h-12 w-full appearance-none rounded-lg border bg-background py-3 pr-12 pl-4 text-sm outline-none transition-colors placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/40 [&::-webkit-search-cancel-button]:hidden [&::-webkit-search-decoration]:hidden"
@@ -109,7 +125,7 @@ export function MenuBrowser({ section, items }: { section: MenuSectionConfig; it
           <button
             type="button"
             aria-label="Clear menu search"
-            onClick={() => setQuery("")}
+            onClick={() => updateQuery("")}
             className="absolute top-1/2 right-2 inline-flex size-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring"
           >
             <X aria-hidden className="size-4" />
